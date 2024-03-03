@@ -1,0 +1,4 @@
+![6-2 Lab](https://github.com/EthanBailey27/Net150/assets/143431574/363631fc-2e30-4848-9ce7-41e18b6bb37f)
+![Screenshot 2024-02-27 222831](https://github.com/EthanBailey27/Net150/assets/143431574/0e7847e4-6935-4935-991c-20ce6dfe2ac2)
+
+In this lab, we were tasked with connecting a complex triple router network based on 3 buildings and having them ping each other. First we placed 6 pcs, 3 switches and 3 routers. The we assigned corded them together and wrote in their respective IP's, subnets and broadcast addresses. at first my network wouldn't work and after many tries I was still stuck. I asked for help and was told I had needed to update the RIP software to version 2. As soon as I did that everything worked exactly as planned. 
